@@ -65,7 +65,7 @@
 <table align="center">
   <tr>
     <td align="center" valign="top" width="33%">
-      <a href="https://github.com/paulosnp/cynops-tools"><img src="assets/project-cynops-tools.png" width="250" alt="Cynops Tools" /></a><br/>
+      <img src="assets/project-cynops-tools.png" width="250" alt="Cynops Tools" /><br/>
       Self-hosted hub with 16 document, image, and data tools.
     </td>
     <td align="center" valign="top" width="33%">
