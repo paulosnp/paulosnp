@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/card.png" width="240" alt="Paulo Cardoso card: Legendary Creature — Full Stack Developer, 6/6" />
+  <img src="assets/card-im-fine.png" width="260" alt="I'm Fine card: Legendary Creature — Full Stack Developer, 0/6, defender, indestructible" />
 </p>
 
 <p align="center">
@@ -94,5 +94,5 @@
 </p>
 
 <p align="center">
-  <sub>Fan-made. Magic: The Gathering is a trademark of Wizards of the Coast; this profile is not affiliated with it.</sub>
+  <sub>Fan-made. Magic: The Gathering is a trademark of Wizards of the Coast; this profile is not affiliated with it.<br/>Card art inspired by KC Green's “This is fine”.</sub>
 </p>
