@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.png" width="100%" alt="Paulo Cardoso" />
+  <img src="assets/name-bar.png" width="100%" alt="Paulo Cardoso" />
 </p>
 
 <p align="center">
@@ -59,7 +59,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/section-mao.png" width="70%" alt="Cards in Hand · Projects" />
+  <img src="assets/section-projects.png" width="70%" alt="Cards in Hand · Projects" />
 </p>
 
 <table align="center">
