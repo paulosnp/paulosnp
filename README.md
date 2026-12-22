@@ -8,8 +8,9 @@
 
 <p align="center">
   Hi! I'm Paulo, a full-stack developer based in Recife, Brazil.<br/>
-  I build and run internal web systems for the City of Jaboatão dos Guararapes,<br/>
-  including the timesheet system used by about 12,000 public employees.<br/>
+  I build and maintain web systems for the City of Jaboatão dos Guararapes.<br/>
+  I take part in the whole process: talking to the people who will use the system,<br/>
+  designing the interface, writing the front-end and back-end, and deploying it.<br/>
   I care a lot about security and self-hosted infrastructure.
 </p>
 
