@@ -65,15 +65,15 @@
 <table align="center">
   <tr>
     <td align="center" valign="top" width="33%">
-      <img src="assets/project-cynops-tools.png" width="250" alt="Cynops Tools" /><br/>
+      <img src="assets/project-cynops-tools-v2.png" width="250" alt="Cynops Tools" /><br/>
       Self-hosted hub with 16 document, image, and data tools.
     </td>
     <td align="center" valign="top" width="33%">
-      <a href="https://github.com/paulosnp/cata-log-platform"><img src="assets/project-cata-log.png" width="250" alt="Cata Log" /></a><br/>
+      <a href="https://github.com/paulosnp/cata-log-platform"><img src="assets/project-cata-log-v2.png" width="250" alt="Cata Log" /></a><br/>
       Marketplace for artisans, with a Spring Boot API, React storefront, and Flutter app.
     </td>
     <td align="center" valign="top" width="33%">
-      <a href="https://github.com/paulosnp/auto-commit-plugin"><img src="assets/project-caveman-commit.png" width="250" alt="Caveman Commit" /></a><br/>
+      <a href="https://github.com/paulosnp/auto-commit-plugin"><img src="assets/project-caveman-commit-v2.png" width="250" alt="Caveman Commit" /></a><br/>
       VS Code extension that writes commit messages with Codex CLI or Claude Code CLI.
     </td>
   </tr>
