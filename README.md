@@ -14,7 +14,10 @@
 </p>
 
 <p align="center">
-  <img src="assets/card-im-fine.png" width="260" alt="I'm Fine card: Legendary Creature — Full Stack Developer, 0/6, defender, indestructible" />
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/card-im-fine.png" />
+    <img src="assets/card-im-fine-fire.webp" width="260" alt="I'm Fine card: Legendary Creature — Full Stack Developer, 0/6, defender, indestructible" />
+  </picture>
 </p>
 
 <p align="center">
